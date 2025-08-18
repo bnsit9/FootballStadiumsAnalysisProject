@@ -1,0 +1,1425 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20252.25.0514.2217                               -->
+<workbook original-version='18.1' source-build='2025.2.0 (20252.25.0514.2217)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <MapboxVectorStylesAndLayers />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='stadiums_cleaned_ready' inline='true' name='federated.001f5s909qfp7s16ad16w1w28s6v' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='stadiums_cleaned_ready' name='textscan.1mxcv7m0p9apaj1fm4uzu14ihah5'>
+            <connection class='textscan' directory='C:/Users/seyli/Downloads' filename='stadiums_cleaned_ready.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1mxcv7m0p9apaj1fm4uzu14ihah5' name='stadiums_cleaned_ready.csv' table='[stadiums_cleaned_ready#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='fr_FR'>
+            <column datatype='integer' name='rank' ordinal='0' />
+            <column datatype='string' name='Stadium' ordinal='1' />
+            <column datatype='integer' name='Capacity' ordinal='2' />
+            <column datatype='string' name='City' ordinal='3' />
+            <column datatype='string' name='Country' ordinal='4' />
+            <column datatype='string' name='Region' ordinal='5' />
+            <column datatype='string' name='Tenants' ordinal='6' />
+            <column datatype='string' name='Sports' ordinal='7' />
+            <column datatype='real' name='latitude' ordinal='8' />
+            <column datatype='real' name='longitude' ordinal='9' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[stadiums_cleaned_ready.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;fr_FR&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;€&quot;</attribute>
+              <attribute datatype='string' name='decimal-char'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;fr_FR&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+              <attribute datatype='string' name='thousands-char'>&quot; &quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>rank</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[rank]</local-name>
+            <parent-name>[stadiums_cleaned_ready.csv]</parent-name>
+            <remote-alias>rank</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[stadiums_cleaned_ready.csv_AD4F1683C6384419AE60FAE595E8B948]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Stadium</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Stadium]</local-name>
+            <parent-name>[stadiums_cleaned_ready.csv]</parent-name>
+            <remote-alias>Stadium</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LFR_RFR' />
+            <object-id>[stadiums_cleaned_ready.csv_AD4F1683C6384419AE60FAE595E8B948]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Capacity</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Capacity]</local-name>
+            <parent-name>[stadiums_cleaned_ready.csv]</parent-name>
+            <remote-alias>Capacity</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[stadiums_cleaned_ready.csv_AD4F1683C6384419AE60FAE595E8B948]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>City</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[City]</local-name>
+            <parent-name>[stadiums_cleaned_ready.csv]</parent-name>
+            <remote-alias>City</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LFR_RFR' />
+            <object-id>[stadiums_cleaned_ready.csv_AD4F1683C6384419AE60FAE595E8B948]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Country</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Country]</local-name>
+            <parent-name>[stadiums_cleaned_ready.csv]</parent-name>
+            <remote-alias>Country</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LFR_RFR' />
+            <object-id>[stadiums_cleaned_ready.csv_AD4F1683C6384419AE60FAE595E8B948]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Region</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Region]</local-name>
+            <parent-name>[stadiums_cleaned_ready.csv]</parent-name>
+            <remote-alias>Region</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LFR_RFR' />
+            <object-id>[stadiums_cleaned_ready.csv_AD4F1683C6384419AE60FAE595E8B948]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Tenants</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Tenants]</local-name>
+            <parent-name>[stadiums_cleaned_ready.csv]</parent-name>
+            <remote-alias>Tenants</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LFR_RFR' />
+            <object-id>[stadiums_cleaned_ready.csv_AD4F1683C6384419AE60FAE595E8B948]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Sports</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Sports]</local-name>
+            <parent-name>[stadiums_cleaned_ready.csv]</parent-name>
+            <remote-alias>Sports</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LFR_RFR' />
+            <object-id>[stadiums_cleaned_ready.csv_AD4F1683C6384419AE60FAE595E8B948]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>latitude</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[latitude]</local-name>
+            <parent-name>[stadiums_cleaned_ready.csv]</parent-name>
+            <remote-alias>latitude</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[stadiums_cleaned_ready.csv_AD4F1683C6384419AE60FAE595E8B948]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>longitude</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[longitude]</local-name>
+            <parent-name>[stadiums_cleaned_ready.csv]</parent-name>
+            <remote-alias>longitude</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[stadiums_cleaned_ready.csv_AD4F1683C6384419AE60FAE595E8B948]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='StadiumsCount' datatype='integer' name='[Calculation_1168965620315242496]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='COUNT([Stadium])' />
+      </column>
+      <column datatype='string' name='[City]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+      <column datatype='string' name='[Country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+      <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+      <column caption='stadiums_cleaned_ready.csv' datatype='table' name='[__tableau_internal_object_id__].[stadiums_cleaned_ready.csv_AD4F1683C6384419AE60FAE595E8B948]' role='measure' type='quantitative' />
+      <column aggregation='Avg' caption='Latitude' datatype='real' name='[latitude]' role='measure' semantic-role='[Geographical].[Latitude]' type='quantitative' />
+      <column aggregation='Avg' caption='Longitude' datatype='real' name='[longitude]' role='measure' semantic-role='[Geographical].[Longitude]' type='quantitative' />
+      <column caption='Rank' datatype='integer' name='[rank]' role='measure' type='quantitative' />
+      <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+      <drill-paths>
+        <drill-path name='Country, City'>
+          <field>[Country]</field>
+          <field>[City]</field>
+        </drill-path>
+      </drill-paths>
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='fr_FR' class='hyper' dbname='C:/Users/seyli/AppData/Local/Temp/TableauTemp/#TableauTemp_0mv56yt11yzf3x19v3ydq0m1s9lw.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='08/13/2025 01:49:52 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>rank</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[rank]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>rank</remote-alias>
+              <ordinal>0</ordinal>
+              <family>stadiums_cleaned_ready.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>543</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[stadiums_cleaned_ready.csv_AD4F1683C6384419AE60FAE595E8B948]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Stadium</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Stadium]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Stadium</remote-alias>
+              <ordinal>1</ordinal>
+              <family>stadiums_cleaned_ready.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>533</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LFR_RFR' />
+              <object-id>[stadiums_cleaned_ready.csv_AD4F1683C6384419AE60FAE595E8B948]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Capacity</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Capacity]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Capacity</remote-alias>
+              <ordinal>2</ordinal>
+              <family>stadiums_cleaned_ready.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>387</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[stadiums_cleaned_ready.csv_AD4F1683C6384419AE60FAE595E8B948]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>City</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[City]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>City</remote-alias>
+              <ordinal>3</ordinal>
+              <family>stadiums_cleaned_ready.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>452</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LFR_RFR' />
+              <object-id>[stadiums_cleaned_ready.csv_AD4F1683C6384419AE60FAE595E8B948]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Country</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Country]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Country</remote-alias>
+              <ordinal>4</ordinal>
+              <family>stadiums_cleaned_ready.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>91</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LFR_RFR' />
+              <object-id>[stadiums_cleaned_ready.csv_AD4F1683C6384419AE60FAE595E8B948]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Region</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Region]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Region</remote-alias>
+              <ordinal>5</ordinal>
+              <family>stadiums_cleaned_ready.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>13</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LFR_RFR' />
+              <object-id>[stadiums_cleaned_ready.csv_AD4F1683C6384419AE60FAE595E8B948]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Tenants</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Tenants]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Tenants</remote-alias>
+              <ordinal>6</ordinal>
+              <family>stadiums_cleaned_ready.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>462</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LFR_RFR' />
+              <object-id>[stadiums_cleaned_ready.csv_AD4F1683C6384419AE60FAE595E8B948]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Sports</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Sports]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Sports</remote-alias>
+              <ordinal>7</ordinal>
+              <family>stadiums_cleaned_ready.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>61</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LFR_RFR' />
+              <object-id>[stadiums_cleaned_ready.csv_AD4F1683C6384419AE60FAE595E8B948]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>latitude</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[latitude]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>latitude</remote-alias>
+              <ordinal>8</ordinal>
+              <family>stadiums_cleaned_ready.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>539</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[stadiums_cleaned_ready.csv_AD4F1683C6384419AE60FAE595E8B948]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>longitude</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[longitude]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>longitude</remote-alias>
+              <ordinal>9</ordinal>
+              <family>stadiums_cleaned_ready.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>539</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[stadiums_cleaned_ready.csv_AD4F1683C6384419AE60FAE595E8B948]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:Region:nk]' type='palette'>
+            <map to='#499894'>
+              <bucket>&quot;South America&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Africa&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Middle East&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Western Asia&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;South Asia&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;North Africa&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Central Asia&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;North America&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;South East Asia&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Oceania&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;East Asia&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Southeast Asia&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Europe&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;FR&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='stadiums_cleaned_ready.csv' id='stadiums_cleaned_ready.csv_AD4F1683C6384419AE60FAE595E8B948'>
+            <properties context=''>
+              <relation connection='textscan.1mxcv7m0p9apaj1fm4uzu14ihah5' name='stadiums_cleaned_ready.csv' table='[stadiums_cleaned_ready#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='fr_FR'>
+                  <column datatype='integer' name='rank' ordinal='0' />
+                  <column datatype='string' name='Stadium' ordinal='1' />
+                  <column datatype='integer' name='Capacity' ordinal='2' />
+                  <column datatype='string' name='City' ordinal='3' />
+                  <column datatype='string' name='Country' ordinal='4' />
+                  <column datatype='string' name='Region' ordinal='5' />
+                  <column datatype='string' name='Tenants' ordinal='6' />
+                  <column datatype='string' name='Sports' ordinal='7' />
+                  <column datatype='real' name='latitude' ordinal='8' />
+                  <column datatype='real' name='longitude' ordinal='9' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <mapsources>
+    <mapsource name='Tableau' />
+  </mapsources>
+  <worksheets>
+    <worksheet name='Geographical Distribution In The World'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='stadiums_cleaned_ready' name='federated.001f5s909qfp7s16ad16w1w28s6v' />
+          </datasources>
+          <mapsources>
+            <mapsource name='Tableau' />
+          </mapsources>
+          <datasource-dependencies datasource='federated.001f5s909qfp7s16ad16w1w28s6v'>
+            <column datatype='integer' name='[Capacity]' role='measure' type='quantitative' />
+            <column datatype='string' name='[City]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+            <column datatype='string' name='[Country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Stadium]' role='dimension' type='nominal' />
+            <column aggregation='Avg' caption='Latitude' datatype='real' name='[latitude]' role='measure' semantic-role='[Geographical].[Latitude]' type='quantitative' />
+            <column aggregation='Avg' caption='Longitude' datatype='real' name='[longitude]' role='measure' semantic-role='[Geographical].[Longitude]' type='quantitative' />
+            <column-instance column='[City]' derivation='None' name='[none:City:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Country]' derivation='None' name='[none:Country:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Stadium]' derivation='None' name='[none:Stadium:nk]' pivot='key' type='nominal' />
+            <column-instance column='[latitude]' derivation='None' name='[none:latitude:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[longitude]' derivation='None' name='[none:longitude:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Capacity]' derivation='Sum' name='[sum:Capacity:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.001f5s909qfp7s16ad16w1w28s6v].[none:longitude:qk]' field-type='quantitative' max='33086603.858933214' min='26738261.4446146' projection='EPSG:3857' range-type='fixed' scope='cols' type='space' />
+            <encoding attr='space' class='0' field='[federated.001f5s909qfp7s16ad16w1w28s6v].[none:latitude:qk]' field-type='quantitative' max='5211230.808160983' min='3504274.6272696219' projection='EPSG:3857' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='in-tooltip' field='[federated.001f5s909qfp7s16ad16w1w28s6v].[none:latitude:qk]' value='true' />
+          </style-rule>
+          <style-rule element='map'>
+            <format attr='washout' value='0.0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.001f5s909qfp7s16ad16w1w28s6v].[none:Region:nk]' />
+              <lod column='[federated.001f5s909qfp7s16ad16w1w28s6v].[none:Country:nk]' />
+              <lod column='[federated.001f5s909qfp7s16ad16w1w28s6v].[none:City:nk]' />
+              <lod column='[federated.001f5s909qfp7s16ad16w1w28s6v].[sum:Capacity:qk]' />
+              <text column='[federated.001f5s909qfp7s16ad16w1w28s6v].[none:Stadium:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.001f5s909qfp7s16ad16w1w28s6v].[none:latitude:qk]</rows>
+        <cols>[federated.001f5s909qfp7s16ad16w1w28s6v].[none:longitude:qk]</cols>
+      </table>
+      <simple-id uuid='{125D793C-53F2-4E3B-9D07-2D3B55382F46}' />
+    </worksheet>
+    <worksheet name='Repartition of Stadiums In The World By Region'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='stadiums_cleaned_ready' name='federated.001f5s909qfp7s16ad16w1w28s6v' />
+          </datasources>
+          <datasource-dependencies datasource='federated.001f5s909qfp7s16ad16w1w28s6v'>
+            <column caption='StadiumsCount' datatype='integer' name='[Calculation_1168965620315242496]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNT([Stadium])' />
+            </column>
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Stadium]' role='dimension' type='nominal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_1168965620315242496]' derivation='User' name='[pcto:usr:Calculation_1168965620315242496:qk]' pivot='key' type='quantitative'>
+              <table-calc ordering-type='Rows' type='PctTotal' />
+            </column-instance>
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='height' value='541' />
+            <format attr='width' value='514' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <encodings>
+              <color column='[federated.001f5s909qfp7s16ad16w1w28s6v].[none:Region:nk]' />
+              <text column='[federated.001f5s909qfp7s16ad16w1w28s6v].[none:Region:nk]' />
+              <text column='[federated.001f5s909qfp7s16ad16w1w28s6v].[pcto:usr:Calculation_1168965620315242496:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{D3C1730E-55AC-4EA0-8CF4-E303716ECF51}' />
+    </worksheet>
+    <worksheet name='Stadium&apos;s Location By Region'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='stadiums_cleaned_ready' name='federated.001f5s909qfp7s16ad16w1w28s6v' />
+          </datasources>
+          <datasource-dependencies datasource='federated.001f5s909qfp7s16ad16w1w28s6v'>
+            <column caption='StadiumsCount' datatype='integer' name='[Calculation_1168965620315242496]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNT([Stadium])' />
+            </column>
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Stadium]' role='dimension' type='nominal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_1168965620315242496]' derivation='User' name='[usr:Calculation_1168965620315242496:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.001f5s909qfp7s16ad16w1w28s6v].[none:Region:nk]'>
+            <groupfilter function='level-members' level='[none:Region:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.001f5s909qfp7s16ad16w1w28s6v].[none:Region:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='height' field='[federated.001f5s909qfp7s16ad16w1w28s6v].[none:Region:nk]' value='95' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.001f5s909qfp7s16ad16w1w28s6v].[none:Region:nk]' />
+              <text column='[federated.001f5s909qfp7s16ad16w1w28s6v].[usr:Calculation_1168965620315242496:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minheight' value='608' />
+                <format attr='maxheight' value='608' />
+                <format attr='minwidth' value='780' />
+                <format attr='maxwidth' value='780' />
+                <format attr='aspect' value='0' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.001f5s909qfp7s16ad16w1w28s6v].[usr:Calculation_1168965620315242496:qk]</rows>
+        <cols>[federated.001f5s909qfp7s16ad16w1w28s6v].[none:Region:nk]</cols>
+      </table>
+      <simple-id uuid='{A55EC78C-8B83-4639-B3E4-9A224BC881E9}' />
+    </worksheet>
+    <worksheet name='Top 10 Stadium By Rank'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='stadiums_cleaned_ready' name='federated.001f5s909qfp7s16ad16w1w28s6v' />
+          </datasources>
+          <datasource-dependencies datasource='federated.001f5s909qfp7s16ad16w1w28s6v'>
+            <column datatype='string' name='[Stadium]' role='dimension' type='nominal' />
+            <column-instance column='[Stadium]' derivation='None' name='[none:Stadium:nk]' pivot='key' type='nominal' />
+            <column caption='Rank' datatype='integer' name='[rank]' role='measure' type='quantitative' />
+            <column-instance column='[rank]' derivation='Sum' name='[sum:rank:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <computed-sort column='[federated.001f5s909qfp7s16ad16w1w28s6v].[none:Stadium:nk]' direction='ASC' using='[federated.001f5s909qfp7s16ad16w1w28s6v].[sum:rank:qk]' />
+          <filter class='quantitative' column='[federated.001f5s909qfp7s16ad16w1w28s6v].[sum:rank:qk]' included-values='in-range'>
+            <min>1</min>
+            <max>10</max>
+          </filter>
+          <slices>
+            <column>[federated.001f5s909qfp7s16ad16w1w28s6v].[sum:rank:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='height' field='[federated.001f5s909qfp7s16ad16w1w28s6v].[none:Stadium:nk]' value='23' />
+            <format attr='width' value='27' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='width' field='[federated.001f5s909qfp7s16ad16w1w28s6v].[none:Stadium:nk]' value='296' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.001f5s909qfp7s16ad16w1w28s6v].[sum:rank:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.001f5s909qfp7s16ad16w1w28s6v].[none:Stadium:nk]</rows>
+        <cols />
+      </table>
+      <simple-id uuid='{789B8B2B-A071-43AD-A346-00BB90D503B4}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Tableau de bord 1'>
+      <style />
+      <size sizing-mode='automatic' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='39602' id='7' param='horz' type-v2='layout-flow' w='99034' x='483' y='929'>
+            <zone h='39602' id='5' type-v2='layout-basic' w='81653' x='483' y='929'>
+              <zone h='39602' id='10' name='Stadium&apos;s Location By Region' w='30042' x='483' y='929'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='39602' id='12' name='Top 10 Stadium By Rank' w='26536' x='55600' y='929'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='39602' id='9' name='Repartition of Stadiums In The World By Region' show-title='false' w='25075' x='30525' y='929'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+            <zone fixed-size='288' h='39602' id='6' is-fixed='true' param='vert' type-v2='layout-flow' w='17381' x='82136' y='929'>
+              <zone h='35191' id='8' name='Geographical Distribution In The World' pane-specification-id='0' param='[federated.001f5s909qfp7s16ad16w1w28s6v].[none:Region:nk]' type-v2='color' w='17381' x='82136' y='929'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone h='58540' id='3' name='Geographical Distribution In The World' w='99034' x='483' y='40531'>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1250' minheight='1250' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='14' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98142' id='13' param='vert' type-v2='layout-flow' w='99034' x='483' y='929'>
+                <zone fixed-size='280' h='39602' id='10' is-fixed='true' name='Stadium&apos;s Location By Region' w='30042' x='483' y='929'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='39602' id='9' is-fixed='true' name='Repartition of Stadiums In The World By Region' show-title='false' w='25075' x='30525' y='929'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='39602' id='12' is-fixed='true' name='Top 10 Stadium By Rank' w='26536' x='55600' y='929'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='58540' id='3' is-fixed='true' name='Geographical Distribution In The World' w='99034' x='483' y='40531'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='35191' id='8' name='Geographical Distribution In The World' pane-specification-id='0' param='[federated.001f5s909qfp7s16ad16w1w28s6v].[none:Region:nk]' type-v2='color' w='17381' x='82136' y='929'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{BA9718D4-D1C9-4090-AD97-F3CF0D3D2A66}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.25' source-height='37'>
+    <window class='worksheet' name='Stadium&apos;s Location By Region'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='169'>
+            <card param='[federated.001f5s909qfp7s16ad16w1w28s6v].[none:Region:nk]' type='filter' />
+            <card pane-specification-id='0' param='[federated.001f5s909qfp7s16ad16w1w28s6v].[none:Region:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{BB78FCDF-54AD-4832-84A8-DC36DF2FAD62}' />
+    </window>
+    <window class='worksheet' name='Top 10 Stadium By Rank'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{8B45E6EF-F944-48FF-8C65-F09A12C63616}' />
+    </window>
+    <window class='worksheet' name='Repartition of Stadiums In The World By Region'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='100'>
+            <card pane-specification-id='0' param='[federated.001f5s909qfp7s16ad16w1w28s6v].[none:Region:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{F55E4F9F-AB06-4080-98D7-2A102E10EC24}' />
+    </window>
+    <window class='worksheet' name='Geographical Distribution In The World'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='169'>
+            <card pane-specification-id='0' param='[federated.001f5s909qfp7s16ad16w1w28s6v].[none:Region:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{FFD4D4EA-AF99-4BE5-8FFC-AC60F1FE9E3A}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Tableau de bord 1'>
+      <viewpoints>
+        <viewpoint name='Geographical Distribution In The World'>
+          <zoom type='entire-view' />
+          <default-map-tool-selection tool='1' />
+        </viewpoint>
+        <viewpoint name='Repartition of Stadiums In The World By Region'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Stadium&apos;s Location By Region'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Top 10 Stadium By Rank' />
+      </viewpoints>
+      <active id='3' />
+      <simple-id uuid='{59B700FD-EBF0-4809-9900-10293FB3C174}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Tableau de bord 1' width='192'>
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>
